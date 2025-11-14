@@ -1,5 +1,7 @@
 # How to Create a Simple Flyer Layout in Adobe InDesign
 
+![Flyer templates](/flyers.png)
+
 Creating a flyer in Adobe InDesign is a straightforward process that allows you to design professional-looking promotional materials. This tutorial will walk you through the basic steps to create a simple flyer layout.
 
 ## 1. Create a New Document
